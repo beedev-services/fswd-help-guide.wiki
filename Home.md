@@ -1,1 +1,1 @@
-Welcome to the fswd-help-guide wiki!
+Welcome to the Full Stack Help Guide wiki!
