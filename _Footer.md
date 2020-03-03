@@ -1,1 +1,1 @@
-Created by WEBPT15
+Created by WEBPT15 Lambda School Students
